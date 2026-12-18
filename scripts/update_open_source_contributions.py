@@ -83,7 +83,14 @@ def fetch_contributions() -> list[dict]:
     for item in nodes:
         repository = item.get("repository", {}).get("nameWithOwner", "")
         owner = repository.split("/", 1)[0]
-        if not repository or owner.casefold() == USERNAME.casefold():
+        if (
+            not repository
+            or owner.casefold() == USERNAME.casefold()
+            or (
+                item["__typename"] == "Issue"
+                and status_for(item) == "Closed"
+            )
+        ):
             continue
         contributions.append(item)
 

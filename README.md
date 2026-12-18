@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-banner.png" width="92%" height="230" alt="Dark technology banner with software interface details and network connections" />
+  <img src="./assets/profile-banner.png" width="100%" height="230" alt="Dark technology banner with software interface details and network connections" />
 </p>
 
 <table width="92%" align="center">
@@ -70,15 +70,15 @@
     <td width="55%" align="center" valign="top">
       <img src="https://img.shields.io/badge/Activity-Repositories-164E63?style=flat-square&labelColor=0F172A" alt="Activity and repositories" /><br />
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=shashankrxj&show_icons=true&hide_rank=true&hide_border=true&card_width=390&theme=dark_github" />
-        <img width="390" height="195" src="https://github-stats-extended.vercel.app/api?username=shashankrxj&show_icons=true&hide_rank=true&hide_border=true&card_width=390&theme=light_github" alt="GitHub activity and repository statistics" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=shashankrxj&show_icons=true&hide_rank=true&hide_border=true&card_width=430&theme=dark_github" />
+        <img width="430" height="215" src="https://github-stats-extended.vercel.app/api?username=shashankrxj&show_icons=true&hide_rank=true&hide_border=true&card_width=430&theme=light_github" alt="GitHub activity and repository statistics" />
       </picture>
     </td>
     <td width="45%" align="center" valign="top">
       <img src="https://img.shields.io/badge/Languages-Mix-164E63?style=flat-square&labelColor=0F172A" alt="Language mix" /><br />
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=shashankrxj&layout=normal&langs_count=5&hide_border=true&card_width=390&theme=dark_github" />
-        <img width="390" height="195" src="https://github-stats-extended.vercel.app/api/top-langs/?username=shashankrxj&layout=normal&langs_count=5&hide_border=true&card_width=390&theme=light_github" alt="Most used languages in public repositories" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=shashankrxj&layout=normal&langs_count=5&hide_border=true&card_width=430&theme=dark_github" />
+        <img width="430" height="215" src="https://github-stats-extended.vercel.app/api/top-langs/?username=shashankrxj&layout=normal&langs_count=5&hide_border=true&card_width=430&theme=light_github" alt="Most used languages in public repositories" />
       </picture>
     </td>
   </tr>
@@ -86,7 +86,7 @@
 
 <h3 align="center">Open-source contributions</h3>
 
-<p align="center"><sub>Latest public pull requests and issues in other repositories.</sub></p>
+<p align="center"><sub>Latest public pull requests and open issues in other repositories.</sub></p>
 
 <!-- OPEN_SOURCE_CONTRIBUTIONS:START -->
 <table align="center" width="92%">
