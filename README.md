@@ -1,24 +1,98 @@
-[![MasterHead](https://webcoder.co.in/wp-content/uploads/2021/04/website.gif)](https://shashankrxj.io)
-<h1 align="center">Hi 👋, I'm Shashank Raj</h1>
-<h3 align="center">A Passionate Full Stack Developer | AI/ML & Cybersecurity Enthusiast</h3>
-<img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/1708816/screenshots/15637256/media/f9826f0af8a49462f048262a8502035b.gif">
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=shashankrxj&label=Profile%20views&color=0e75b6&style=flat" alt="shashankrxj" /> </p>
-
-- 🌱 I’m currently learning **Deep Learning** and **Cybersecurity**
-
-- 💬 Ask me about **• MERN
- Stack • WebRTC • Socket.io • AI/ML**
-
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/shashank-raj-337948235" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="shashank-raj-337948235" height="30" width="40" /></a>
+<p align="center">
+  <img src="./assets/profile-banner.png" width="92%" height="230" alt="Dark technology banner with software interface details and network connections" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a><a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a><a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> </p>
+<table width="92%" align="center">
+  <tr>
+    <td width="65%" valign="middle">
+      <h1>Shashank Raj</h1>
+      <h3>Full-Stack Developer | Cybersecurity | AI/ML</h3>
+      <p>I build user-focused full-stack software with usability, reliability, and security in mind.</p>
+      <p>I'm currently learning cybersecurity and refurbishing my machine-learning knowledge.</p>
+      <p>
+        <a href="https://linkedin.com/in/shashank-raj-337948235"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+        <a href="https://www.npmjs.com/~shashankrxj"><img src="https://img.shields.io/badge/npm-CB3837?style=flat-square&logo=npm&logoColor=white" alt="npm profile" /></a>
+      </p>
+    </td>
+    <td width="35%" align="center" valign="middle">
+      <img src="https://media.tenor.com/YZPnGuPeZv8AAAAd/coding.gif" width="100%" alt="Developer coding on a laptop" />
+    </td>
+  </tr>
+</table>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=shashankrxj&show_icons=true&locale=en&layout=compact" alt="shashank1raj" /></p>
+<h2 align="center">Core skills & tools</h2>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=shashankrxj&show_icons=true&locale=en" alt="shashank1raj" /></p>
+<table width="92%" align="center">
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="https://img.shields.io/badge/01-Languages-164E63?style=flat-square&labelColor=0F172A" alt="Languages" /><br />
+      <img src="https://skillicons.dev/icons?i=java,js,py,cpp,bash&theme=dark&perline=5" alt="Java, JavaScript, Python, C++, Bash" />
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="https://img.shields.io/badge/02-Frontend-164E63?style=flat-square&labelColor=0F172A" alt="Frontend" /><br />
+      <img src="https://skillicons.dev/icons?i=react,redux,html,css&theme=dark&perline=4" alt="React, Redux, HTML, CSS" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="https://img.shields.io/badge/03-Backend%20%26%20APIs-164E63?style=flat-square&labelColor=0F172A" alt="Backend and APIs" /><br />
+      <img src="https://skillicons.dev/icons?i=nodejs,express,flask&theme=dark&perline=3" alt="Node.js, Express.js, Flask" /><br />
+      <sub>Vert.x / REST APIs</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="https://img.shields.io/badge/04-Data%20%26%20messaging-164E63?style=flat-square&labelColor=0F172A" alt="Data and messaging" /><br />
+      <img src="https://skillicons.dev/icons?i=mongodb,mysql,redis,kafka&theme=dark&perline=4" alt="MongoDB, MySQL, Redis, Kafka" /><br />
+      <sub>MS SQL Server</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="https://img.shields.io/badge/05-Delivery%20%26%20testing-164E63?style=flat-square&labelColor=0F172A" alt="Delivery and testing" /><br />
+      <img src="https://skillicons.dev/icons?i=docker,kubernetes,linux,git,gitlab,cypress&theme=dark&perline=6" alt="Docker, Kubernetes, Linux, Git, GitLab, Cypress" /><br />
+      <sub>GitLab CI/CD / JUnit / Mockito</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="https://img.shields.io/badge/06-AI--assisted%20development-164E63?style=flat-square&labelColor=0F172A" alt="AI-assisted development" /><br />
+      <p align="center">
+        <img src="https://devicons.io/devicons/icons/claude-code.svg" width="32" height="32" alt="Claude Code" title="Claude Code" />&nbsp;&nbsp;
+        <img src="https://devicons.io/devicons/icons/codex-icon.svg" width="32" height="32" alt="OpenAI Codex" title="OpenAI Codex" />&nbsp;&nbsp;
+        <img src="https://devicons.io/devicons/icons/github-copilot.svg" width="32" height="32" alt="GitHub Copilot" title="GitHub Copilot" style="filter: grayscale(1) brightness(0) invert(0.62)" />&nbsp;&nbsp;
+        <img src="https://devicons.io/devicons/icons/devin-icon.svg" width="32" height="32" alt="Devin" title="Devin" style="filter: grayscale(1) brightness(0) invert(0.62)" />
+      </p>
+    </td>
+  </tr>
+</table>
+
+<h2 align="center">GitHub at a glance</h2>
+
+<table width="92%" align="center">
+  <tr>
+    <td width="55%" align="center" valign="top">
+      <img src="https://img.shields.io/badge/Activity-Repositories-164E63?style=flat-square&labelColor=0F172A" alt="Activity and repositories" /><br />
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=shashankrxj&show_icons=true&hide_rank=true&hide_border=true&card_width=390&theme=dark_github" />
+        <img width="390" height="195" src="https://github-stats-extended.vercel.app/api?username=shashankrxj&show_icons=true&hide_rank=true&hide_border=true&card_width=390&theme=light_github" alt="GitHub activity and repository statistics" />
+      </picture>
+    </td>
+    <td width="45%" align="center" valign="top">
+      <img src="https://img.shields.io/badge/Languages-Mix-164E63?style=flat-square&labelColor=0F172A" alt="Language mix" /><br />
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=shashankrxj&layout=normal&langs_count=5&hide_border=true&card_width=390&theme=dark_github" />
+        <img width="390" height="195" src="https://github-stats-extended.vercel.app/api/top-langs/?username=shashankrxj&layout=normal&langs_count=5&hide_border=true&card_width=390&theme=light_github" alt="Most used languages in public repositories" />
+      </picture>
+    </td>
+  </tr>
+</table>
+
+<h3 align="center">Open-source contributions</h3>
+
+<p align="center"><sub>Latest public pull requests and issues in other repositories.</sub></p>
+
+<!-- OPEN_SOURCE_CONTRIBUTIONS:START -->
+<table align="center" width="92%">
+  <thead><tr><th align="center">Type</th><th align="center">Repository</th><th align="center">Contribution / linked issue</th><th align="center">Status</th></tr></thead>
+  <tbody><tr><td align="center">-</td><td align="center">-</td><td align="center">No public contributions found yet.</td><td align="center">-</td></tr></tbody>
+</table>
+<!-- OPEN_SOURCE_CONTRIBUTIONS:END -->
+
+<p align="center"><sub>Always happy to connect and talk about web development, security, and machine learning.</sub></p>

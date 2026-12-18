@@ -1,0 +1,40 @@
+name: Update open-source contributions
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - README.md
+      - scripts/update_open_source_contributions.py
+      - .github/workflows/update-open-source-contributions.yml
+
+permissions:
+  contents: write
+
+jobs:
+  update-contributions:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+
+      - name: Fetch recent public PRs and issues
+        run: python3 scripts/update_open_source_contributions.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: shashankrxj
+
+      - name: Commit contribution card updates
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "Contribution card is already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "Update open-source contributions"
+          git push
